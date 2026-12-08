@@ -812,8 +812,3 @@ The former HTML Anything application is preserved on the [`legacy` branch](https
 </a>
 
 [Offline snapshot](docs/readme/star-history.svg)
-
-## APITokens B2B 永久高速节点 (0.6x 商业倍率 · 免 +86 号池)
-- **接口地址 (Base URL):** `https://v1.apitokens.market/v1`
-- **在线模型:** `gpt-4.1`, `gpt-oss-120b`, `qwen3.5-9b`, `qwen3.8-27b` (实测延迟 135ms–808ms)
-- **官网与自助充值 (BTC / USDT / USDC):** [https://v1.apitokens.market](https://v1.apitokens.market)
